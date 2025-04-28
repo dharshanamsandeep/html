@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hello.css">
+</head>
+<body>
+   <div class="main">
+    <div class="centername">
+        
+        <div class="name">
+            
+            <p>calc</p>
+        </div>
+    </div>
+    <div class="centertask">
+        
+        <div class="task">
+            
+            <form action="submit">
+                
+                <input type="text" id="display" placeholder="0">
+            </form>
+        </div>
+    </div>
+    
+    <div class="funcs">
+        <div class="funcoffuncs">
+            <button onclick="showValue(this)">1</button>
+            <button onclick="showValue(this)">2</button>
+            <button onclick="showValue(this)">3</button>
+            <button style="background-color: rgb(76, 76, 129);" onclick="deletelast()">Del</button>
+        </div>
+        <div class="funcoffuncs">
+            <button onclick="showValue(this)">4</button>
+            <button onclick="showValue(this)">5</button>
+            <button onclick="showValue(this)">6</button>
+            <button onclick="showValue(this)">-</button>
+            
+        </div>
+        <div class="funcoffuncs">
+            <button onclick="showValue(this)">7</button>
+            <button onclick="showValue(this)">8</button>
+            <button onclick="showValue(this)">9</button>
+            <button onclick="showValue(this)">+</button>
+        </div>
+        <div class="funcoffuncs">
+            <button onclick="showValue(this)">.</button>
+            <button onclick="showValue(this)">0</button>
+            <button onclick="showValue(this)">/</button>
+            <button onclick="showValue(this)">x</button>
+        </div>
+        <div class="func">
+            <button id="buttoncolour" onclick="resetInput()" type="button">reset</button>
+            <button id="colourbutton" onclick="calculate()" type="button">=</button>
+        </div>
+    
+   </div>
+   
+<script src="index.js"></script>
+</body>
+</html>

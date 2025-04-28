@@ -1,0 +1,131 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main{
+    /* border: 2px solid red; */
+    height: 100vh;
+    width: 100vw;
+    /*display: flex;
+    justify-content: center; */
+    background-color: rgb(90, 90, 164);
+     
+}
+
+.name{
+    color: white;
+    /* border: 2px solid yellowgreen; */
+    height: 5%;
+    width: 80%;
+     /* display: flex;
+    justify-content: center;  */
+}
+
+.centername{
+    display: flex;
+    justify-content: center; 
+}
+.centertask{
+    display: flex;
+    justify-content: center; 
+}
+
+.task{
+    /* border: 2px solid yellowgreen; */
+    height: 10%;
+    width: 80%;
+    display: flex;
+    justify-content: flex-end;
+    
+}
+form,input{
+    color: white;
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: right;
+    font-size: 2rem;
+    background-color: rgb(11, 11, 46);
+}
+
+.funcs{
+    margin-top: 20px;
+    margin-left: 77.5px;
+    /* border: 2px solid yellowgreen; */
+    height: 80%;
+    width:  80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(37, 37, 63);   
+}
+
+.funcoffuncs{
+    /* border: 2px solid pink; */
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.funcoffuncs button{
+    height: 50%;
+    width: 20%;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: rgb(225, 221, 221);
+    
+}
+.funcoffuncs button:active{
+    transform: scale(0.97);
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.funcoffuncs button:focus{
+    /* outline: 2px solid black; */
+    outline-offset: 2px;
+}
+
+.func{
+    /* border: 2px solid pink; */
+    height: 15%;
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.func button{
+    padding: 10px 20px;
+    height: 50%;
+    width: 20%;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.func button:active{
+    transform: scale(0.97);
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.func button:focus{
+    /* outline: 2px solid black; */
+    outline-offset: 2px;
+}
+
+#buttoncolour{
+    background-color: rgb(126, 126, 175);
+}
+
+#colourbutton{
+    background-color: rgb(205, 48, 48);
+}

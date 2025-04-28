@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hello.css">
+</head>
+
+<body>
+    <div class="trophy-wrapper">
+        <img style="width: 380px; height: 400px;" class="trophy" src="stars.png" alt="trophy">
+    </div>
+    <div class="appreciation">
+        <p>HURRAY!!</p><br>
+    </div>
+    <div class="statement">
+        <h4>YOU WON THE GAME</h4>
+    </div>
+    <div class="buttons">
+        <button id="playAgainBtn">PLAY AGAIN</button>
+    </div>
+    <div class="rules-container">
+        <button id="rules-btn">RULES</button>
+        <div id="rules-box">
+            <button id="close-btn">&times;</button>
+            <div class="gamerules">
+                <h2>Game Rules</h2>
+            </div>
+            <ul>
+                <li type="">Rock beats scissors, scissors beat paper, and paper beats rock.</li>
+                <li>Agree ahead of time whether you'll count off "rock, paper, scissors, shoot" or just "rock, paper,
+                    scissors."</li>
+                <li>Use rock, paper, scissors to settle minor decisions or simply play to pass the time</li>
+                <li>If both players lay down the same hand, each player lays down another hand</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const rulesBtn = document.getElementById('rules-btn');
+        const rulesBox = document.getElementById('rules-box');
+        const closeBtn = document.getElementById('close-btn');
+
+        rulesBtn.addEventListener('click', () => {
+            rulesBox.style.display = 'block';
+        });
+
+        closeBtn.addEventListener('click', () => {
+            rulesBox.style.display = 'none';
+        });
+        
+        const playAgainBtn = document.getElementById('playAgainBtn');
+        playAgainBtn.addEventListener('click', function () {
+            localStorage.clear(); 
+            window.location.href = "index.html"; 
+        });
+
+    </script>
+</body>
+
+</html>

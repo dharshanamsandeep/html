@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="modificationfornaming">
+        <div class="naming">
+            <div class="heading">
+                <p style="color: white;">ROCK</p>
+                <P style="color: white;">PAPER</P>
+                <p style="color: white;">SCISSORS</p>
+            </div>
+            <div class="firstscore">
+                <div class="yourscore">
+                    <p>Yourscore</p>
+                </div>
+                <div class="score1">
+                    <input id="player-score" type="text" value="0" readonly>
+                </div>
+            </div>
+            <div class="secondscore">
+                <div class="computerscore">
+                    <p>Computerscore</p>
+                </div>
+                <div class="score2">
+                    <input id="computer-score" type="text" value="0" readonly>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="game-container">
+        <div class="container">
+            <svg class="lines" viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg">
+                <line x1="80" y1="80" x2="320" y2="80" />
+                <line x1="80" y1="80" x2="200" y2="280" />
+                <line x1="320" y1="80" x2="200" y2="280" />
+            </svg>
+
+            <div class="buttons" id="choices">
+                <button id="rock-btn" onclick="play('rock')" class="rps-button rock"> 
+                    <span style="color: black;" class="symbol">✊</span>
+                </button>
+                <button id="scissors-btn" class="rps-button scissors" onclick="play('scissors')"> 
+                    <span style="color: black;" class="symbol">✌️</span>
+                </button>
+                <button id="paper-btn" onclick="play('paper')" class="rps-button paper">   
+                    <span style="color: black;" class="symbol">✋</span>
+                </button>
+            </div>
+        </div>
+        <div id="result">
+            <div class="game-result">
+                <div id="hey" class="choice player-choice">
+                    <p>YOU PICKED</p>
+
+                    <div id="player-choice-icon" class="icon circle player-color">
+                        ✌️
+                    </div>
+
+                </div>
+
+                <div class="result-message">
+                    <h2>YOU WIN</h2>
+                    <p>AGAINST PC</p>
+                </div>
+
+                <div id="hey" class="choice pc-choice">
+                    <p>PC PICKED</p>
+
+                    <div id="pc-choice-icon" class="icon circle pc-color">
+                        ✋
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div id="after-game-buttons" style="display: none;">
+            <button id="play-again-btn" onclick="resetGame()">Play Again</button>
+
+        </div>
+    </div>
+    <div class="rules-container">
+        <button id="rules-btn">RULES</button>
+        <div id="next-btn" hidden>
+            <a href="hello.html"><button onclick="nextRound()">NEXT</button></a>
+        </div>
+        <div id="rules-box">
+            <button id="close-btn">&times;</button>
+            <div class="gamerules">
+                <h2>Game Rules</h2>
+            </div>
+            <ul>
+                <li>Rock beats scissors, scissors beat paper, and paper beats rock.</li>
+                <li>Agree ahead of time whether you'll count off "rock, paper, scissors, shoot" or just "rock, paper,scissors."</li>
+                <li>Use rock, paper, scissors to settle minor decisions or simply play to pass the time</li>
+                <li>If both players lay down the same hand, each player lays down another hand</li>
+            </ul>
+        </div>
+    </div>    
+
+
+    <script src="script.js">
+    </script>
+</body>
+
+</html>
